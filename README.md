@@ -66,14 +66,16 @@ For more examples, [Adun's eight-prompt exercise](https://adun.dev/ai-tutor-test
 
 ## Compare tutors in your language
 
-We built ten companion projects around different study decisions. Each includes material you can check yourself.
+These twelve projects each test a different skill. Each includes a way to check the answer yourself.
 
 | Language and project | A question you can test |
 | --- | --- |
+| [Bahasa Indonesia · Membaca peta](https://github.com/parlorsky/tutor-ia-peta-id) | Can a five-segment walk tie a three-segment walk for the shortest distance? Find two ways to get to school when a bridge is closed, then check the distance in Python. |
 | [Deutsch · Lernen mit eigenen Unterlagen](https://github.com/parlorsky/ki-lernassistenten-quellen) | Which rule applies when a newer source changes only the morning bird count? Check the exact sentence in the source. |
 | [Español · Matemáticas](https://github.com/parlorsky/tutores-ia-matematicas) | Two students simplify a fraction to the same value. Can the tutor spot the shortcut that fails on the next fraction? |
 | [Français · Conversation en anglais](https://github.com/parlorsky/tuteurs-ia-langues) | Can you reschedule a bike pickup in English when the first time offered is too late? Try a four-message exchange. |
 | [Italiano · Ritmo musicale](https://github.com/parlorsky/tutor-ia-ritmo) | Can two bars have identical claps and different note lengths? Generate both sound clips offline and compare them millisecond by millisecond. |
+| [Polski · Logika](https://github.com/parlorsky/testy-tutorow-logika-pl) | Can a counterexample disprove a claim even when a simpler one exists? Test six arguments in Polish or English against their truth tables. |
 | [Português · Aprender SQL](https://github.com/parlorsky/tutores-ia-sql) | Why do the receipts and the sales ledger agree when both totals are wrong? Reproduce the join in SQLite. |
 | [Русский · Выбор ИИ-репетитора](https://github.com/parlorsky/ai-tutors-ru) | Do you need a study plan, help with one step, or timed practice? Match your requirements to documented features. |
 | [العربية · رسوم الحركة](https://github.com/parlorsky/ai-tutors-physics-ar) | Does the cart stop when it reaches position zero? Compare three graphs and verify the slopes from the raw measurements. |
