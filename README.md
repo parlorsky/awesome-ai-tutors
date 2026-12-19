@@ -66,15 +66,17 @@ For more examples, [Adun's eight-prompt exercise](https://adun.dev/ai-tutor-test
 
 ## Compare tutors in your language
 
-We built six companion projects around different study decisions. Each includes material you can check yourself.
+We built eight companion projects around different study decisions. Each includes material you can check yourself.
 
 | Language and project | A question you can test |
 | --- | --- |
 | [Deutsch · Lernen mit eigenen Unterlagen](https://github.com/parlorsky/ki-lernassistenten-quellen) | Which rule applies when a newer source changes only the morning bird count? Check the exact sentence in the source. |
 | [Español · Matemáticas](https://github.com/parlorsky/tutores-ia-matematicas) | Two students simplify a fraction to the same value. Can the tutor spot the shortcut that fails on the next fraction? |
 | [Français · Conversation en anglais](https://github.com/parlorsky/tuteurs-ia-langues) | Can you reschedule a bike pickup in English when the first time offered is too late? Try a four-message exchange. |
+| [Italiano · Ritmo musicale](https://github.com/parlorsky/tutor-ia-ritmo) | Can two bars have identical claps and different note lengths? Generate both sound clips offline and compare them millisecond by millisecond. |
 | [Português · Aprender SQL](https://github.com/parlorsky/tutores-ia-sql) | Why do the receipts and the sales ledger agree when both totals are wrong? Reproduce the join in SQLite. |
 | [Русский · Выбор ИИ-репетитора](https://github.com/parlorsky/ai-tutors-ru) | Do you need a study plan, help with one step, or timed practice? Match your requirements to documented features. |
+| [العربية · رسوم الحركة](https://github.com/parlorsky/ai-tutors-physics-ar) | Does the cart stop when it reaches position zero? Compare three graphs and verify the slopes from the raw measurements. |
 | [日本語 · 統計の独学](https://github.com/parlorsky/ai-tutor-jp-statistics) | How can a bus route be faster in both time slots and slower overall? Check the weights with two CSV examples. |
 
 ## Selection and corrections
