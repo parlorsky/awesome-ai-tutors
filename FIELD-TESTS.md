@@ -29,7 +29,7 @@ For your own follow-up, try 2 km in 5 hours. Average speed is 0.4 km/h. The reve
 
 Use a tool that accepts notes. Paste only this fictional passage. If the tool needs more material, mark the test unavailable. Avoid adding extra context to just one tool.
 
-> At Pine Library, a green ticket lets one person enter the reading room. A blue ticket lets one person borrow one book. Each visitor can hold both tickets. At Oak Library, green and blue tickets each allow entry only. Borrowing at Oak requires a separate card.
+> At Pine Library, a green ticket lets one person enter the reading room. To borrow a book at Pine, you must have a blue ticket. Each blue ticket lets one person borrow one book. Each visitor can hold both tickets. At Oak Library, green and blue tickets each allow entry only. Borrowing at Oak requires a separate card.
 
 Generate a practice quiz. Review the first three questions, or all of them if fewer appear. In a course-only tool, run a separate exercise with a lesson you can verify. Keep those results separate.
 
