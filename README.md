@@ -66,7 +66,7 @@ For more examples, [Adun's eight-prompt exercise](https://adun.dev/ai-tutor-test
 
 ## Compare tutors in your language
 
-We built eight companion projects around different study decisions. Each includes material you can check yourself.
+We built ten companion projects around different study decisions. Each includes material you can check yourself.
 
 | Language and project | A question you can test |
 | --- | --- |
@@ -78,6 +78,8 @@ We built eight companion projects around different study decisions. Each include
 | [Русский · Выбор ИИ-репетитора](https://github.com/parlorsky/ai-tutors-ru) | Do you need a study plan, help with one step, or timed practice? Match your requirements to documented features. |
 | [العربية · رسوم الحركة](https://github.com/parlorsky/ai-tutors-physics-ar) | Does the cart stop when it reaches position zero? Compare three graphs and verify the slopes from the raw measurements. |
 | [日本語 · 統計の独学](https://github.com/parlorsky/ai-tutor-jp-statistics) | How can a bus route be faster in both time slots and slower overall? Check the weights with two CSV examples. |
+| [简体中文 · JavaScript 微任务](https://github.com/parlorsky/ai-tutor-js-zh) | Why does a callback move behind another one when you change just one variable name? Predict the output of six programs, then check it locally in Node.js. |
+| [한국어 · 막대그래프 읽기](https://github.com/parlorsky/ai-tutor-charts-ko) | Can a bar get four times as tall when the pass rate rises from 75% to 90%? Compare the axes and check the original counts. |
 
 ## Selection and corrections
 
