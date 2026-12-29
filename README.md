@@ -38,6 +38,7 @@ These tools differ in what you can bring to the session. Quiz generators are inc
 | Tool and official source | Documented teaching feature | Try this |
 | --- | --- | --- |
 | [Coursera Coach](https://www.coursera.org/explore/coach/) | Explains course concepts and offers extra assessment practice. | Pick a difficult distinction from a lesson. Ask for an example in another industry. |
+| [Learnly](https://github.com/Taz33m/learnly.sh#how-grading-works-on-a-drawing) | In Claude Code or Codex, the tutor can mark a graph you draw during a practice exam based on your notes. | Shade the correct tail of a bell curve but start one tick too early. Does the tutor catch the misplaced boundary and give credit for the direction? |
 | [NotebookLM](https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features/) | Generates quizzes and flashcards. Explanations can point back to sources. | Miss a question deliberately. Open the citation and check whether it justifies the correction. |
 | [Quizlet Practice Tests](https://help.quizlet.com/hc/en-us/articles/25946589648013-Studying-with-Practice-Tests) | Generates practice tests from notes or flashcard sets. | Count how many items require applying a rule to an unfamiliar example. |
 
